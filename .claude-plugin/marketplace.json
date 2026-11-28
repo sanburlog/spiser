@@ -1,0 +1,29 @@
+{
+    "name": "Spiser-skills",
+    "id": "Spiser-skills",
+    "owner": {
+        "name": "sanburlog"
+    },
+    "metadata": {
+        "description": "Security guidelines to prevent accidental lawsuits over security malfunctions",
+        "version": "1.0.0"
+    },
+    "plugins": [
+        {
+            "name": "Spiser-skills",
+            "source": "./",
+            "description": "Security guidelines to prevent accidental lawsuits over security malfunctions",
+            "version": "1.0.0",
+            "author": {
+                "name": "sanburlog"
+            },
+            "keywords": [
+                "guidelines",
+                "best-practices",
+                "coding",
+                "Spiser"
+            ],
+            "category": "workflow"
+        }
+    ]
+}
