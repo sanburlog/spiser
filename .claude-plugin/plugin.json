@@ -1,0 +1,11 @@
+{
+    "name": "Spiser-skills",
+    "description": "Security guidelines to prevent accidental lawsuits over security malfunctions",
+    "version": "1.0.0",
+    "author": {
+        "name": "sanburlog"
+    },
+    "license": "MIT",
+    "keywords": ["guidelines", "best-practices", "coding", "Spiser"],
+    "skills": ["./skills/spiser-guidelines"]
+}
